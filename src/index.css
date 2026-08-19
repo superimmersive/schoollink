@@ -1,0 +1,51 @@
+:root {
+  --ink: #111111;
+  --ink-soft: #6b6b6b;
+  --paper: #fafafa;
+  --line: #e8e8e8;
+  --danger: #c43c3c;
+  --danger-soft: #f8ecec;
+  --desk: #ececec;
+  --font-display: 'Sora', 'Segoe UI', sans-serif;
+  --font-body: 'Sora', 'Segoe UI', sans-serif;
+  /* iPhone 16 Pro logical points */
+  --phone-w: 402px;
+  --phone-h: 874px;
+  --radius: 12px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--desk);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
